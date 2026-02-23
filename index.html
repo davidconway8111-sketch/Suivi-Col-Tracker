@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suivi Col – Interactive Tracker Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Suivi Col Tracker</h1>
+        <p>Interface inspirée de <a href="https://suivicol.fr/" target="_blank">SuiviCol.fr</a></p>
+    </header>
+
+    <main class="main-content">
+        <section class="tracker-card">
+            <input type="text" id="trackInput" placeholder="Entrez numéro de suivi">
+            <button id="trackBtn">Suivre</button>
+        </section>
+
+        <section class="progress-section hidden" id="progressSection">
+            <div class="progress-ring" id="progressRing">
+                <svg width="130" height="130">
+                    <circle class="ring-bg" cx="65" cy="65" r="55"></circle>
+                    <circle class="ring-bar" cx="65" cy="65" r="55"></circle>
+                </svg>
+                <span id="progressValue">0%</span>
+            </div>
+            <div id="statusText" class="status-text">En attente...</div>
+        </section>
+
+        <section class="controls">
+            <label for="speedControl">Vitesse animation :</label>
+            <input type="range" id="speedControl" min="1" max="5" value="3">
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,118 @@
+/* Base Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f4f7;
+    color: #222;
+    text-align: center;
+}
+
+/* Header */
+.header {
+    background: white;
+    padding: 1.5rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.header a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.header a:hover {
+    text-decoration: underline;
+}
+
+/* Tracker */
+.tracker-card {
+    margin-top: 2rem;
+}
+
+.tracker-card input {
+    padding: 0.7rem;
+    width: 280px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.tracker-card input:focus {
+    border-color: #007bff;
+}
+
+.tracker-card button {
+    padding: 0.7rem 1.2rem;
+    margin-left: 0.5rem;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tracker-card button:hover {
+    background: #0056b3;
+}
+
+/* Progress Ring */
+.hidden {
+    display: none;
+}
+
+.progress-section {
+    margin-top: 2rem;
+}
+
+.progress-ring {
+    position: relative;
+    width: 130px;
+    height: 130px;
+    margin: auto;
+}
+
+.ring-bg {
+    fill: none;
+    stroke: #ddd;
+    stroke-width: 12;
+}
+
+.ring-bar {
+    fill: none;
+    stroke: #007bff;
+    stroke-width: 12;
+    stroke-dasharray: 345;
+    stroke-dashoffset: 345;
+    transition: stroke-dashoffset 0.6s ease-out;
+}
+
+#progressValue {
+    position: absolute;
+    font-size: 1.3rem;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.status-text {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Controls */
+.controls {
+    margin-top: 2rem;
+    font-size: 0.95rem;
+}
+
+.controls input[type="range"] {
+    width: 220px;
+    margin-top: 0.5rem;
+}
